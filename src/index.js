@@ -14,6 +14,14 @@ teste();
 
 console.log("Mensagem C");
 
+// function com 1 parâmetro saudacao(nome)
+function saudacao(nome) {
+    console.log("Olá, " + nome + "!");
+}
+saudacao("Alex");
+saudacao("Janaia");
+saudacao("Maria");
+
 //function com 2 parâmetros Apresenta(name, idade) 
 function Apresenta(name, idade) {
     console.log(name + " tem " + idade + " anos");
@@ -44,3 +52,4 @@ function cadastrarProduto(nome, preco, categoria, quantidade) {
 }
 
 cadastrarProduto("Parafuso de rosca", 2, "Ferragens", 30);
+
