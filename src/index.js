@@ -53,3 +53,17 @@ function cadastrarProduto(nome, preco, categoria, quantidade) {
 
 cadastrarProduto("Parafuso de rosca", 2, "Ferragens", 30);
 
+
+// exemplo de função com 2 parâmetros verificar ALUNO (nome, nota)junto com estrutura de decisão if e else
+function verificarALUNO(nome, nota) {
+    if (nota >= 7) {
+        console.log(nome + " aprovado. ")
+        
+    } else{
+        console.log(nome + " reprovado. ");
+    }
+    
+}
+verificarALUNO("Alex", 8)
+verificarALUNO("CARLOS", 5)
+
