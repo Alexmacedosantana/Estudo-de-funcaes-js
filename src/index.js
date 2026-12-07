@@ -67,3 +67,35 @@ function verificarALUNO(nome, nota) {
 verificarALUNO("Alex", 8)
 verificarALUNO("CARLOS", 5)
 
+// exemplo de função com 2 parâmetros verificar ALUNO (nome, nota) junto com estrutura de decisão
+//  if, else if e else
+function verificarAluno(nome, nota) {
+
+    if (nota >= 7) {
+        console.log(nome + " aprovado.");
+
+    } else if (nota >= 5) {
+        console.log(nome + " está de recuperação.");
+
+    } else {
+        console.log(nome + " reprovado.");
+    }
+
+}
+verificarAluno("Alex",6);
+verificarAluno("Maria", 7);
+verificarAluno("Jose", 2.4);
+
+// exemplo de função com 2 parâmetros classificarIdade(nome, idade) junto com estrutura de decisão if, else if e else
+function classificarIdade(nome, idade) {
+   if (idade <= 12) {
+      console.log(nome + "criança"); 
+   } else if (idade <= 17) {
+       console.log(nome + "Adolesente");
+   } else {
+       console.log(nome + "Adulto");
+   }
+}
+classificarIdade("Alex", 10);
+classificarIdade("Maria", 16);
+classificarIdade("Jose", 25);
