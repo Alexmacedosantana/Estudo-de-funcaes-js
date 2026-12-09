@@ -99,3 +99,28 @@ function classificarIdade(nome, idade) {
 classificarIdade("Alex", 10);
 classificarIdade("Maria", 16);
 classificarIdade("Jose", 25);
+
+// exemplo de função com 2 parâmetros calcularDesconto(nome, valor)
+//  junto com estrutura de decisão if, else if e else e operadores logicos && END e criaçao de variavel dentro do sistema
+
+
+function calcularDesconto(nome, valor) {
+    let valorFinal;
+
+    if (valor >= 200) {
+        valorFinal = valor - (valor * 0.15);
+
+    } else if (valor >= 100 && valor < 200) {
+        valorFinal = valor - (valor * 0.10);
+
+    } else {
+        valorFinal = valor;
+    }
+
+    console.log(nome + " pagará R$ " + valorFinal.toFixed(2));
+}
+
+// Chamadas da função
+calcularDesconto("Alex", 200);
+calcularDesconto("Carlos", 150);
+calcularDesconto("Maria", 80);
